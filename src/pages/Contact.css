@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Full Background Layer */
+.overlay {
+  background-color: #061942; /* darker navy */
+  color: #fff;
+  padding: 60px 20px;
+  min-height: 100vh;
+}
+
+/* Top Heading Section */
+.intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.intro h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #bcd4ff;
+}
+
+.intro p {
+  font-size: 16px;
+  color: #cdd7f3;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Main Container */
+.container-contact {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+/* Left Column – Contact Info */
+.contact-info {
+  flex: 1 1 400px;
+  background-color: #132a57; /* darker blue */
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #1c3b7a;
+}
+
+.contact-info h3 {
+  color: #c4d9ff;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #e3eaff;
+}
+
+/* Right Column – Form */
+.contact-form {
+  flex: 1 1 400px;
+  background-color: #d3d7e0;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.contact-form h2 {
+  color: #0a1a3f;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 2px solid #1d2f52;
+  background: transparent;
+  color: #000;
+  font-size: 15px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #5b5b5b;
+}
+
+/* Submit Button */
+.contact-form button {
+  background-color: #132a57;
+  color: #d3e2ff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #0d2043;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .container-contact {
+    flex-direction: column;
+  }
+}

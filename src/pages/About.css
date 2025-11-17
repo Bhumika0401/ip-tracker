@@ -1,0 +1,145 @@
+/* /* .about-section {
+  padding: 70px 20px;
+}
+*/
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  transition: 0.3s ease;
+}
+
+.section-title:hover {
+  color: transparent;
+  -webkit-text-stroke: 1px #ffffffd5;
+  cursor: pointer;
+} 
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: justify;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.9s ease-out;
+}
+
+.about-content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about-content p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: var(--text-muted, #d4d4d4);
+} */
+
+
+/* 
+
+.about-section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+/* Hover Outline Title */
+.about-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.6rem;
+  font-weight: 700;
+  transition: 0.3s ease;
+} 
+
+/* .about-title:hover {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--primary-blue);
+}
+
+/* Main content box (Style B + glass effect from Style D) */
+/* .about-box {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+
+  background: rgba(22, 33, 62, 0.55);         /* card-bg + transparency */
+  /* border-radius: var(--border-radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(4px);                 /* soft glass effect */
+  /* box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35); Style B shadow */
+
+  /* text-align: justify;
+  color: var(--text-muted);
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}  */
+ 
+/* When visible on scroll */
+/* .about-box.show {
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+/* .about-box p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+} */
+
+/* Small glow effect on hover */
+/* .about-box:hover {
+  box-shadow: 0 12px 30px rgba(63, 81, 181, 0.45); /* soft blue glow */
+  /* transform: scale(1.01);
+}   */
+
+:root {
+  --bg-dark: #04070d;
+  --bg-dark-alt: #0c1118;
+  --terminal-green: #00ff88;
+  --matrix-green: #14ff46;
+  --neon-cyan: #00eaff;
+  --neon-purple: #b336ff;
+  --text-light: #dce7df;
+  --text-muted: #90a8a0;
+
+  --card-bg: rgba(12, 18, 26, 0.55);
+  --border: rgba(0,255,150,0.25);
+
+  --radius: 12px;
+  --radius-lg: 20px;
+
+  --glow-green: 0 0 18px rgba(0,255,120,0.4);
+  --glow-cyan: 0 0 18px rgba(0,234,255,0.4);
+}
+
+.about-section {
+  padding: 4rem 0;
+  padding-bottom: 150px;
+  height: 70vh;
+  display: block;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  margin-top: 700px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  opacity: 0;
+  transform: translateY(25px);
+  transition: 0.8s ease;
+}
+
+.about-content.show {
+  opacity: 1;
+  transform: translateY(0);
+  display: block;
+}
+
+.about-content p {
+  margin-bottom: 1.2rem;
+} 
+

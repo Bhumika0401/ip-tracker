@@ -1,0 +1,161 @@
+/* ========== Testimonials Section ========== */
+.testimonial-grid {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;      /* 🔥 Forces all cards to equal height */
+    margin-top: 1.5rem;
+}
+
+.testimonial-card {
+    background-color: var(--card-bg);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius-md);
+    box-shadow: 0 4px 15px var(--shadow-light);
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    width: 320px;              /* 🔧 Slightly wider, looks cleaner */
+    min-height: 220px;         /* 🔧 Ensures card never collapses */
+    height: auto;              /* Allows normal expansion */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* keeps quote top & author bottom */
+}
+
+/* Hover */
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px var(--primary-blue);
+}
+
+/* Quote Text */
+.testimonial-card .quote {
+    font-style: italic;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-sm);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Author */
+.testimonial-card .author {
+    font-weight: 600;
+    color: var(--primary-blue);
+    text-align: right;
+    font-size: 0.95rem;
+    margin-top: auto;          /* 🔥 Forces author to always stick bottom */
+}
+
+/* MOBILE FIX */
+@media (max-width: 600px) {
+    .testimonial-card {
+        width: 100%;
+        min-height: 180px;
+    }
+}
+
+
+.testimonial-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  margin-top: 2rem;
+}
+
+.testimonial-track {
+  display: flex;
+  transition: transform 0.6s ease;
+}
+
+/* Glass morphism card */
+.testimonial-card {
+  padding: 1.6rem;
+  margin: 0.5rem;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+  transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
+/* Text */
+.quote {
+  color: var(--text-light);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.author {
+  color: var(--primary-blue);
+  font-weight: 600;
+  text-align: right;
+  margin-top: 1rem;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .testimonial-card {
+    margin: 0.3rem;
+  }
+}
+
+.testimonials-section {
+  padding: 60px 0;
+
+  /* Smooth dark gradient with neon glow */
+  background: radial-gradient(
+      circle at top left,
+      rgba(0, 140, 255, 0.15),
+      rgba(0, 0, 0, 0.9)
+    ),
+    linear-gradient(
+      135deg,
+      rgba(0, 180, 255, 0.08),
+      rgba(0, 0, 0, 0.95)
+    );
+
+  backdrop-filter: blur(4px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle animated neon particles */
+.testimonials-section::before {
+  content: "";
+  position: absolute;
+  width: 180%;
+  height: 180%;
+  top: -40%;
+  left: -40%;
+
+  background: radial-gradient(
+    circle,
+    rgba(0, 140, 255, 0.25) 0%,
+    transparent 70%
+  );
+
+  animation: floatGlow 6s infinite alternate ease-in-out;
+  filter: blur(100px);
+  opacity: 0.45;
+}
+
+@keyframes floatGlow {
+  from {
+    transform: translate(0px, 0px);
+  }
+  to {
+    transform: translate(60px, -40px);
+  }
+}
